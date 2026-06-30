@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Landing Page</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+        <h1 class="logo">Portifólio</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#api">Consultas API</a></li>
+            </ul>
+        </nav>
+</header>
+
+    <section id="inicio" class="container">
+        <div class="texto">
+            <h2>Olá, eu sou a Camily.</h2>
+            <p>Estudante de Análise e Desenvolvimento de Sistemas,
+                com foco em Front-End e desenvolvimento web.</p>
+            <a href="#sobre" class="botao">Conheça mais</a>
+        </div>
+
+        <div class="imagem">
+            <img src="img/camily.jpeg 2.jpeg" alt="Minha foto">
+        </div>
+    </section>
+
+    <section id="sobre" class="container">
+        <div class="texto">
+            <h2>Sobre mim</h2>
+
+            <p> Atualmente estudo desenvolvimento web utilizando HTML,
+                CSS e JavaScript em aulas mestradas pelo professor William. Gosto de aprender a criar interfaces bonitas,
+                linkar com outras fontes e gostaria de aprender futuramente mais sobre a cibersegurança de sistemas.</p>
+        </div>
+    </section>
+
+    <section id="habilidades" class="container">
+        <div class="texto">
+            <h2>Habilidades</h2>
+            <ul class="lista">
+                <li>HTML5</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Git e GitHub</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contato" class="container">
+
+        <div class="texto">
+            <h2>Contato</h2>
+
+            <p><a href="https://github.com/camilyvitoriarezende5-debug" target="_blank">GitHub</a></p>
+
+            <p><a href="https://www.linkedin.com/in/camily-vitória-rezende-frasson-715845355?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">LinkedIn</a></p>
+
+            <p><a href="https://www.instagram.com/camily_rezende._?igsh=bXZsY2VxbnY4cGlo" target="_blank">Instagram</a></p>
+
+            <p><a href="mailto:camilyvitoriarezende5@email.com">Email</a></p>
+
+        </div>
+    </section>
+
+<section id="api" class="container">
+    <div class="api">
+        <h2>BrasilAPI</h2>
+        <p>Consulte informações utilizando a BrasilAPI.</p>
+
+<div class="card-api">
+     <h3>Consultar CEP</h3>
+     <input type="text" id="cep" placeholder="Digite um CEP">
+     <button onclick="buscarCep()">Pesquisar</button>
+    <div id="resultadoCep"></div>
+</div>
+
+<div class="card-api">
+     <h3>Consultar CNPJ</h3>
+       <input type="text" id="cnpj" placeholder="Digite um CNPJ">
+      <button onclick="buscarCnpj()">Pesquisar</button>
+     <div id="resultadoCnpj"></div>
+</div>
+
+<div class="card-api">
+        <h3>Consultar DDD</h3>
+        <input type="text" id="ddd" placeholder="Digite um DDD">
+        <button onclick="buscarDdd()">Pesquisar</button>
+        <div id="resultadoDdd"></div>
+</div>
+    </div>
+
+</section>
+<script src="script.js"></script>
+</body>
+
+</html>
